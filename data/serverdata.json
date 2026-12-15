@@ -1,0 +1,12 @@
+{
+    "min-console-version": "1.0.1",
+    "admins": [
+        {
+            "name": "Administrator",
+            "user-id": "REPLACE_WITH_PHOTON_USER_ID"
+        }
+    ],
+    "super-admins": [
+        "Administrator"
+    ]
+}
